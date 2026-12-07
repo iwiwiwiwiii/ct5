@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "serve": "^14.2.8"
+  }
+}
